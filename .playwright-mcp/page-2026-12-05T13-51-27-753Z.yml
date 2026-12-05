@@ -1,0 +1,101 @@
+- generic [active] [ref=f8e1]:
+  - generic [ref=f8e2]:
+    - banner [ref=f8e3]:
+      - generic [ref=f8e4]:
+        - generic [ref=f8e5]: ERPNext
+        - generic [ref=f8e7]:
+          - link "GitHub" [ref=f8e8] [cursor=pointer]:
+            - /url: https://github.com/frappe/erpnext
+          - button [ref=f8e11]
+          - button [ref=f8e15]
+    - button "Open navigation menu" [ref=f8e18] [cursor=pointer]:
+      - generic [ref=f8e20]: Menu
+  - main [ref=f8e24]:
+    - article [ref=f8e25]:
+      - generic [ref=f8e26]:
+        - generic [ref=f8e27]:
+          - generic [ref=f8e28]: Introduction
+          - generic [ref=f8e29]:
+            - link "Edit page" [ref=f8e30] [cursor=pointer]:
+              - /url: /wiki-app/spaces/24hrpr6es9/page/0r96j5uv87?edit=1
+            - button "Copy page as Markdown" [ref=f8e34] [cursor=pointer]
+            - button "More page actions" [ref=f8e39] [cursor=pointer]
+        - heading "Getting Started with ERPNext" [level=1] [ref=f8e44]
+      - generic [ref=f8e45]:
+        - paragraph [ref=f8e46]: Getting started with ERPNext can seem overwhelming, but focusing on these steps will help you set up and integrate the system effectively. Here’s a streamlined approach to kickstart your ERPNext journey.
+        - paragraph [aria-hidden] [ref=f8e47]
+        - paragraph [ref=f8e48]:
+          - strong [ref=f8e49]: 1. Define Your Needs
+        - list [ref=f8e50]:
+          - listitem [ref=f8e51]:
+            - strong [ref=f8e52]: Identify Requirements
+            - text: ": Determine the key features you need (e.g., inventory management, accounting)."
+          - listitem [ref=f8e53]:
+            - strong [ref=f8e54]: Set Goals
+            - text: ": Clarify what you aim to achieve with ERPNext."
+        - paragraph [aria-hidden] [ref=f8e55]
+        - paragraph [ref=f8e56]:
+          - strong [ref=f8e57]: 2. Choose Deployment
+        - list [ref=f8e58]:
+          - listitem [ref=f8e59]:
+            - strong [ref=f8e60]: Cloud Hosting
+            - text: ": Opt for an easy setup with minimal infrastructure by using"
+            - link "Frappe Cloud" [ref=f8e61] [cursor=pointer]:
+              - /url: https://frappe.io/cloud
+            - text: or a third-party provider.
+          - listitem [ref=f8e62]:
+            - strong [ref=f8e63]: Self-Hosting
+            - text: ": Install ERPNext on your own server if you have the technical resources and prefer control over your setup."
+        - paragraph [aria-hidden] [ref=f8e64]
+        - paragraph [ref=f8e65]:
+          - strong [ref=f8e66]: 3. Setup ERPNext
+        - list [ref=f8e67]:
+          - listitem [ref=f8e68]:
+            - strong [ref=f8e69]: Cloud
+            - text: ": Sign-up and follow the setup instructions."
+          - listitem [ref=f8e70]:
+            - strong [ref=f8e71]: Self-Hosting
+            - text: ": Prepare your server, and follow the"
+            - link "installation guide" [ref=f8e72] [cursor=pointer]:
+              - /url: https://github.com/frappe/erpnext
+            - text: to set up ERPNext.
+        - paragraph [aria-hidden] [ref=f8e73]
+        - paragraph [ref=f8e74]:
+          - strong [ref=f8e75]: 4. Configure Basic Settings
+        - list [ref=f8e76]:
+          - listitem [ref=f8e77]:
+            - strong [ref=f8e78]: Setup Admin Account
+            - text: ": Create your administrator profile."
+          - listitem [ref=f8e79]:
+            - strong [ref=f8e80]: Enter Company Details
+            - text: ": Input essential information like company name, address, and currency."
+          - listitem [ref=f8e81]:
+            - strong [ref=f8e82]: System Configuration
+            - text: ": Configure different modules and workflows to match your requirements."
+        - paragraph [aria-hidden] [ref=f8e83]
+        - paragraph [ref=f8e84]:
+          - strong [ref=f8e85]: 5. Train and Launch
+        - list [ref=f8e86]:
+          - listitem [ref=f8e87]:
+            - strong [ref=f8e88]: Train Users
+            - text: ": Provide training"
+            - link "sessions or resources" [ref=f8e89] [cursor=pointer]:
+              - /url: https://school.frappe.io/lms/courses
+            - text: to help your team get familiar with ERPNext.
+          - listitem [ref=f8e90]:
+            - strong [ref=f8e91]: Go Live
+            - text: ": Transition to ERPNext for your daily operations and monitor the system for any issues."
+      - navigation [ref=f8e92]:
+        - generic [ref=f8e93]:
+          - link "Concepts and Terms" [ref=f8e94] [cursor=pointer]:
+            - /url: /erpnext/concepts-and-terms
+          - link "Setting Up" [ref=f8e98] [cursor=pointer]:
+            - /url: /erpnext/setting-up
+      - generic [ref=f8e102]:
+        - generic "14-08-2026 16:25:22" [ref=f8e103]: Last updated 4 months ago
+        - generic [ref=f8e105]:
+          - generic [ref=f8e106]: Was this helpful?
+          - radiogroup "Feedback rating" [ref=f8e107]:
+            - radio "Bad" [ref=f8e108] [cursor=pointer]
+            - radio "Ok" [ref=f8e112] [cursor=pointer]
+            - radio "Good" [ref=f8e115] [cursor=pointer]

@@ -1,0 +1,58 @@
+- generic [active] [ref=f37e1]:
+  - region "Setup progress" [ref=f37e2]:
+    - generic [ref=f37e3]:
+      - strong [ref=f37e4]: First run · step 1 of 5
+      - generic [ref=f37e5]: Private to your installation
+  - main [ref=f37e12]:
+    - generic [ref=f37e14]:
+      - paragraph [ref=f37e15]: First run · access
+      - heading "Create the first administrator." [level=1] [ref=f37e16]
+      - paragraph [ref=f37e17]: Claim administrator access for this Juno installation. After setup, new team members join by invitation only.
+      - generic [ref=f37e18]:
+        - generic [ref=f37e19]:
+          - generic [ref=f37e20]: One-time setup key
+          - textbox "One-time setup key" [ref=f37e21]:
+            - /placeholder: Provided by your installation operator
+          - paragraph [ref=f37e22]: The key is disabled as soon as the first administrator is created.
+        - generic [ref=f37e23]:
+          - generic [ref=f37e24]: Full name
+          - textbox "Full name" [ref=f37e25]:
+            - /placeholder: Your name
+        - generic [ref=f37e26]:
+          - generic [ref=f37e27]: Work email
+          - textbox "Work email" [ref=f37e28]:
+            - /placeholder: you@company.com
+        - generic [ref=f37e29]:
+          - generic [ref=f37e30]: Password
+          - textbox "Password" [ref=f37e31]:
+            - /placeholder: At least 12 characters
+        - generic [ref=f37e32]:
+          - generic [ref=f37e33]: Confirm password
+          - textbox "Confirm password" [ref=f37e34]:
+            - /placeholder: Enter it again
+      - button "Set up administrator" [ref=f37e36] [cursor=pointer]: Set up administrator →
+    - complementary "Juno setup context" [ref=f37e37]:
+      - paragraph [ref=f37e38]: JUNO / SETUP PREVIEW
+      - heading "Your business, configured on your terms." [level=2] [ref=f37e40]
+      - paragraph [ref=f37e41]: Juno stays on infrastructure you operate. Review a proposed setup before it changes your instance.
+      - generic "Preview of the selected business blueprint" [ref=f37e42]:
+        - generic [ref=f37e43]:
+          - generic [ref=f37e44]: CONFIGURATION PREVIEW
+          - generic [ref=f37e45]: Draft
+        - generic [ref=f37e46]:
+          - generic [ref=f37e47]: ORGANIZATION
+          - strong [ref=f37e48]: Not entered yet
+        - generic [ref=f37e49]:
+          - strong [ref=f37e50]: Services
+          - generic [ref=f37e51]: 5 modules
+        - generic [ref=f37e52]:
+          - generic [ref=f37e53]: Contacts
+          - generic [ref=f37e55]: Projects
+          - generic [ref=f37e57]: Tasks
+          - generic [ref=f37e59]: Time
+          - generic [ref=f37e61]: Invoices
+        - generic [ref=f37e65]:
+          - strong [ref=f37e66]: Client onboarding
+          - generic [ref=f37e67]: Proposed workflow · review before applying
+      - paragraph [ref=f37e68]:
+        - generic [ref=f37e70]: First admin setup closes after the account is created.

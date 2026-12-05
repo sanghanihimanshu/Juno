@@ -1,0 +1,64 @@
+- generic [active] [ref=f38e1]:
+  - region "Setup progress" [ref=f38e2]:
+    - generic [ref=f38e3]:
+      - strong [ref=f38e4]: First run · step 1 of 5
+      - generic [ref=f38e5]: Private to your installation
+    - generic [ref=f38e12]:
+      - generic [ref=f38e13]: Administrator
+      - generic [ref=f38e14]: Organization
+      - generic [ref=f38e15]: Blueprint
+      - generic [ref=f38e16]: Review
+      - generic [ref=f38e17]: Team
+  - main [ref=f38e18]:
+    - generic [ref=f38e20]:
+      - paragraph [ref=f38e21]: First run · access
+      - heading "Create the first administrator." [level=1] [ref=f38e22]
+      - paragraph [ref=f38e23]: Claim administrator access for this Juno installation. After setup, new team members join by invitation only.
+      - generic [ref=f38e24]:
+        - generic [ref=f38e25]:
+          - generic [ref=f38e26]: One-time setup key
+          - textbox "One-time setup key" [ref=f38e27]:
+            - /placeholder: Provided by your installation operator
+          - paragraph [ref=f38e28]: The key is disabled as soon as the first administrator is created.
+        - generic [ref=f38e29]:
+          - generic [ref=f38e30]: Full name
+          - textbox "Full name" [ref=f38e31]:
+            - /placeholder: Your name
+        - generic [ref=f38e32]:
+          - generic [ref=f38e33]: Work email
+          - textbox "Work email" [ref=f38e34]:
+            - /placeholder: you@company.com
+        - generic [ref=f38e35]:
+          - generic [ref=f38e36]: Password
+          - textbox "Password" [ref=f38e37]:
+            - /placeholder: At least 12 characters
+        - generic [ref=f38e38]:
+          - generic [ref=f38e39]: Confirm password
+          - textbox "Confirm password" [ref=f38e40]:
+            - /placeholder: Enter it again
+      - button "Set up administrator" [ref=f38e42] [cursor=pointer]: Set up administrator →
+    - complementary "Juno setup context" [ref=f38e43]:
+      - paragraph [ref=f38e44]: JUNO / SETUP PREVIEW
+      - heading "Your business, configured on your terms." [level=2] [ref=f38e46]
+      - paragraph [ref=f38e47]: Juno stays on infrastructure you operate. Review a proposed setup before it changes your instance.
+      - generic "Preview of the selected business blueprint" [ref=f38e48]:
+        - generic [ref=f38e49]:
+          - generic [ref=f38e50]: CONFIGURATION PREVIEW
+          - generic [ref=f38e51]: Draft
+        - generic [ref=f38e52]:
+          - generic [ref=f38e53]: ORGANIZATION
+          - strong [ref=f38e54]: Not entered yet
+        - generic [ref=f38e55]:
+          - strong [ref=f38e56]: Services
+          - generic [ref=f38e57]: 5 modules
+        - generic [ref=f38e58]:
+          - generic [ref=f38e59]: Contacts
+          - generic [ref=f38e61]: Projects
+          - generic [ref=f38e63]: Tasks
+          - generic [ref=f38e65]: Time
+          - generic [ref=f38e67]: Invoices
+        - generic [ref=f38e71]:
+          - strong [ref=f38e72]: Client onboarding
+          - generic [ref=f38e73]: Proposed workflow · review before applying
+      - paragraph [ref=f38e74]:
+        - generic [ref=f38e76]: First admin setup closes after the account is created.

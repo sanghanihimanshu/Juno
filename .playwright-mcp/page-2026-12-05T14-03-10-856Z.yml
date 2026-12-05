@@ -1,0 +1,65 @@
+- generic [active] [ref=f18e1]:
+  - banner [ref=f18e2]:
+    - generic [ref=f18e4]:
+      - strong [ref=f18e5]: juno
+      - generic [ref=f18e6]: BUSINESS, YOUR WAY
+    - navigation "Preview alternate authentication screens" [ref=f18e7]:
+      - button "Sign in" [ref=f18e8] [cursor=pointer]
+      - button "Accept invite" [ref=f18e9] [cursor=pointer]
+  - region "First-run setup wizard" [ref=f18e10]:
+    - complementary [ref=f18e11]:
+      - generic [ref=f18e12]: Self-hosted instance · ready
+      - list "Setup progress" [ref=f18e15]:
+        - listitem [ref=f18e16]:
+          - generic [ref=f18e17]: "1"
+          - generic [ref=f18e18]: Administrator
+        - listitem [ref=f18e19]:
+          - generic [ref=f18e20]: "2"
+          - generic [ref=f18e21]: Organization
+        - listitem [ref=f18e22]:
+          - generic [ref=f18e23]: "3"
+          - generic [ref=f18e24]: Blueprint
+        - listitem [ref=f18e25]:
+          - generic [ref=f18e26]: "4"
+          - generic [ref=f18e27]: Review
+        - listitem [ref=f18e28]:
+          - generic [ref=f18e29]: "5"
+          - generic [ref=f18e30]: Team
+      - paragraph [ref=f18e31]: This installation belongs to one organization. You can add legal entities, branches, and workflows after setup.
+    - main [ref=f18e32]:
+      - generic [ref=f18e61]:
+        - paragraph [ref=f18e62]: First run · step 2 of 5
+        - heading "Tell Juno about your organization." [level=1] [ref=f18e63]
+        - paragraph [ref=f18e64]: One installation, one operating organization. Start with the essentials; add legal entities and branches later if you need them.
+        - generic [ref=f18e65]:
+          - generic [ref=f18e66]:
+            - generic [ref=f18e67]:
+              - generic [ref=f18e68]: Organization name
+              - textbox "Organization name" [ref=f18e69]:
+                - /placeholder: e.g. Northline Studio
+            - generic [ref=f18e70]:
+              - generic [ref=f18e71]: Country or region
+              - combobox "Country or region" [ref=f18e72]:
+                - option "Select a country" [selected]
+                - option "United States"
+                - option "United Kingdom"
+                - option "India"
+                - option "Japan"
+                - option "Other"
+            - generic [ref=f18e73]:
+              - generic [ref=f18e74]: Time zone
+              - combobox "Time zone" [ref=f18e75]:
+                - option "Select a time zone" [selected]
+                - option "UTC"
+                - option "Asia/Tokyo"
+                - option "Asia/Kolkata"
+                - option "Europe/London"
+                - option "America/New_York"
+          - generic [ref=f18e76]:
+            - generic [aria-hidden] [ref=f18e77]: i
+            - generic [ref=f18e78]:
+              - strong [ref=f18e79]: Keep it simple for now.
+              - text: Currency and fiscal calendar can be confirmed when you choose a blueprint that needs them.
+          - generic [ref=f18e80]:
+            - button "Back" [ref=f18e81] [cursor=pointer]
+            - button "Continue" [ref=f18e82] [cursor=pointer]: Continue →

@@ -1,0 +1,195 @@
+- generic [active] [ref=f5e1]:
+  - generic [ref=f5e2]:
+    - banner [ref=f5e3]:
+      - generic [ref=f5e4]:
+        - generic [ref=f5e5]: ERPNext
+        - generic [ref=f5e7]:
+          - link "GitHub" [ref=f5e8] [cursor=pointer]:
+            - /url: https://github.com/frappe/erpnext
+          - button [ref=f5e11]
+          - button [ref=f5e15]
+    - button "Open navigation menu" [ref=f5e18] [cursor=pointer]:
+      - generic [ref=f5e20]: Menu
+  - main [ref=f5e24]:
+    - article [ref=f5e25]:
+      - generic [ref=f5e26]:
+        - generic [ref=f5e27]:
+          - generic [ref=f5e28]: Setup
+          - generic [ref=f5e29]:
+            - link "Edit page" [ref=f5e30] [cursor=pointer]:
+              - /url: /wiki-app/spaces/24hrpr6es9/page/0rdhpn8vjh?edit=1
+            - button "Copy page as Markdown" [ref=f5e34] [cursor=pointer]
+            - button "More page actions" [ref=f5e39] [cursor=pointer]
+        - heading "Setting Up" [level=1] [ref=f5e44]
+      - generic [ref=f5e45]:
+        - paragraph [ref=f5e46]: Setting up ERPNext means turning the way your business already works into reliable masters, defaults, permissions, and opening balances. A good setup begins with the decisions that affect every transaction, then moves into the individual modules your team will use.
+        - paragraph [aria-hidden] [ref=f5e47]
+        - paragraph [ref=f5e48]: For Nova Industries, an electronics manufacturer and distributor, this starts with the legal company, fiscal year, chart of accounts, warehouses, items, customers, suppliers, users, and opening balances. Configure these foundations before importing day-to-day transactions.
+        - paragraph [ref=f5e49]:
+          - img "ERPNext Desk showing the installed applications available after sign-in" [ref=f5e50]
+        - paragraph [aria-hidden] [ref=f5e51]
+        - heading [level=2] [ref=f5e52]:
+          - link "Link to Plan the setup" [ref=f5e53] [cursor=pointer]:
+            - /url: "#plan-the-setup"
+            - text: "#"
+          - text: Plan the setup
+        - table [ref=f5e54]:
+          - rowgroup [ref=f5e55]:
+            - row [ref=f5e56]:
+              - columnheader "Decision" [ref=f5e57]
+              - columnheader "Why it matters" [ref=f5e58]
+              - columnheader "Start here" [ref=f5e59]
+          - rowgroup [ref=f5e60]:
+            - row [ref=f5e61]:
+              - cell "Legal entities" [ref=f5e62]
+              - cell "Separates books, tax registrations, currencies, and statutory reporting." [ref=f5e63]
+              - cell [ref=f5e64]:
+                - link "Company" [ref=f5e65] [cursor=pointer]:
+                  - /url: /erpnext/company-setup
+            - row [ref=f5e66]:
+              - cell "Accounting period" [ref=f5e67]
+              - cell "Controls transaction dates and financial reporting." [ref=f5e68]
+              - cell [ref=f5e69]:
+                - link "Fiscal Year" [ref=f5e70] [cursor=pointer]:
+                  - /url: /erpnext/fiscal-year
+            - row [ref=f5e71]:
+              - cell "Accounts" [ref=f5e72]
+              - cell "Determines where every financial transaction is posted." [ref=f5e73]
+              - cell [ref=f5e74]:
+                - link "Chart of Accounts" [ref=f5e75] [cursor=pointer]:
+                  - /url: /erpnext/chart-of-accounts
+            - row [ref=f5e76]:
+              - cell "Stock locations" [ref=f5e77]
+              - cell "Defines where inventory is stored and valued." [ref=f5e78]
+              - cell [ref=f5e79]:
+                - link "Warehouse" [ref=f5e80] [cursor=pointer]:
+                  - /url: /erpnext/warehouse
+            - row [ref=f5e81]:
+              - cell "Access" [ref=f5e82]
+              - cell "Limits what each user can view and change." [ref=f5e83]
+              - cell [ref=f5e84]:
+                - link "Users and Permissions" [ref=f5e85] [cursor=pointer]:
+                  - /url: /erpnext/adding-users
+        - heading [level=2] [ref=f5e86]:
+          - link "Link to Recommended setup order" [ref=f5e87] [cursor=pointer]:
+            - /url: "#recommended-setup-order"
+            - text: "#"
+          - text: Recommended setup order
+        - list [ref=f5e88]:
+          - listitem [ref=f5e89]:
+            - text: Create or review the
+            - link "Company" [ref=f5e90] [cursor=pointer]:
+              - /url: /erpnext/company-setup
+            - text: ", Country, currency, time zone, language, and fiscal year."
+          - listitem [ref=f5e91]:
+            - text: Review
+            - link "System Settings" [ref=f5e92] [cursor=pointer]:
+              - /url: /erpnext/system-settings
+            - text: ","
+            - link "Global Defaults" [ref=f5e93] [cursor=pointer]:
+              - /url: /erpnext/global-defaults
+            - text: ", and Domain Settings."
+          - listitem [ref=f5e94]:
+            - text: Configure the
+            - link "Chart of Accounts" [ref=f5e95] [cursor=pointer]:
+              - /url: /erpnext/chart-of-accounts
+            - text: ", cost centers, taxes, bank accounts, warehouses, and naming rules."
+          - listitem [ref=f5e96]:
+            - text: Create essential masters such as
+            - link "Items" [ref=f5e97] [cursor=pointer]:
+              - /url: /erpnext/item
+            - text: ","
+            - link "Customers" [ref=f5e98] [cursor=pointer]:
+              - /url: /erpnext/customer
+            - text: ", and"
+            - link "Suppliers" [ref=f5e99] [cursor=pointer]:
+              - /url: /erpnext/supplier
+            - text: .
+          - listitem [ref=f5e100]: Add users, roles, and user permissions. Test the setup with the same access your team will use.
+          - listitem [ref=f5e101]:
+            - text: Prepare clean legacy data and use the
+            - link "Data Import" [ref=f5e102] [cursor=pointer]:
+              - /url: /erpnext/data-import
+            - text: tools for required masters and opening balances.
+          - listitem [ref=f5e103]: Run a complete sales, purchase, stock, and accounting cycle before going live.
+        - heading [level=2] [ref=f5e104]:
+          - link "Link to Do not import everything" [ref=f5e105] [cursor=pointer]:
+            - /url: "#do-not-import-everything"
+            - text: "#"
+          - text: Do not import everything
+        - paragraph [ref=f5e106]: Move only the data needed to operate and report from the cutover date. Keep the old system available for historical reporting instead of importing years of low-value transactions. This reduces reconciliation effort and makes problems easier to find.
+        - heading [level=2] [ref=f5e107]:
+          - link "Link to Validate before go-live" [ref=f5e108] [cursor=pointer]:
+            - /url: "#validate-before-go-live"
+            - text: "#"
+          - text: Validate before go-live
+        - paragraph [ref=f5e109]: Confirm opening receivables, payables, bank balances, stock quantities, stock values, fixed assets, taxes, and the trial balance. Ask real users to complete their most common tasks. Correct the setup before the first live transaction, because changing currencies, account structures, or stock rules later can be disruptive.
+        - heading [level=2] [ref=f5e110]:
+          - link "Link to Troubleshooting" [ref=f5e111] [cursor=pointer]:
+            - /url: "#troubleshooting"
+            - text: "#"
+          - text: Troubleshooting
+        - heading [level=3] [ref=f5e112]:
+          - link "Link to A module is missing" [ref=f5e113] [cursor=pointer]:
+            - /url: "#a-module-is-missing"
+            - text: "#"
+          - text: A module is missing
+        - paragraph [ref=f5e114]: Review Domain Settings and Show or Hide Modules. Also confirm that the user has the roles required to access the workspace.
+        - heading [level=3] [ref=f5e115]:
+          - link "Link to Defaults are not appearing" [ref=f5e116] [cursor=pointer]:
+            - /url: "#defaults-are-not-appearing"
+            - text: "#"
+          - text: Defaults are not appearing
+        - paragraph [ref=f5e117]: Check Company defaults, Global Defaults, user defaults, and the relevant module settings. Reload the session after changing system-wide defaults.
+        - heading [level=2] [ref=f5e118]:
+          - link "Link to Frequently asked questions" [ref=f5e119] [cursor=pointer]:
+            - /url: "#frequently-asked-questions"
+            - text: "#"
+          - text: Frequently asked questions
+        - heading [level=3] [ref=f5e120]:
+          - link "Link to Should I set up every module before going live?" [ref=f5e121] [cursor=pointer]:
+            - /url: "#should-i-set-up-every-module-before-going-live"
+            - text: "#"
+          - text: Should I set up every module before going live?
+        - paragraph [ref=f5e122]: Configure the modules needed for the first operational scope, test them thoroughly, and introduce additional modules in controlled phases.
+        - heading [level=3] [ref=f5e123]:
+          - link "Link to Can I change the setup later?" [ref=f5e124] [cursor=pointer]:
+            - /url: "#can-i-change-the-setup-later"
+            - text: "#"
+          - text: Can I change the setup later?
+        - paragraph [ref=f5e125]: Many defaults can be changed, but decisions such as company currency, account structure, stock accounting, and opening balances require careful planning after transactions exist.
+        - heading [level=2] [ref=f5e126]:
+          - link "Link to Related topics" [ref=f5e127] [cursor=pointer]:
+            - /url: "#related-topics"
+            - text: "#"
+          - text: Related topics
+        - list [ref=f5e128]:
+          - listitem [ref=f5e129]:
+            - link "Company" [ref=f5e130] [cursor=pointer]:
+              - /url: /erpnext/company-setup
+          - listitem [ref=f5e131]:
+            - link "System Settings" [ref=f5e132] [cursor=pointer]:
+              - /url: /erpnext/system-settings
+          - listitem [ref=f5e133]:
+            - link "Data Import" [ref=f5e134] [cursor=pointer]:
+              - /url: /erpnext/data-import
+          - listitem [ref=f5e135]:
+            - link "Adding Users" [ref=f5e136] [cursor=pointer]:
+              - /url: /erpnext/adding-users
+          - listitem [ref=f5e137]:
+            - link "Opening Balances" [ref=f5e138] [cursor=pointer]:
+              - /url: /erpnext/opening-balance
+      - navigation [ref=f5e139]:
+        - generic [ref=f5e140]:
+          - link "Getting Started with ERPNext" [ref=f5e141] [cursor=pointer]:
+            - /url: /erpnext/getting-started-with-erpnext
+          - link "Company" [ref=f5e145] [cursor=pointer]:
+            - /url: /erpnext/company-setup
+      - generic [ref=f5e149]:
+        - generic "14-08-2026 17:09:37" [ref=f5e150]: Last updated 4 months ago
+        - generic [ref=f5e152]:
+          - generic [ref=f5e153]: Was this helpful?
+          - radiogroup "Feedback rating" [ref=f5e154]:
+            - radio "Bad" [ref=f5e155] [cursor=pointer]
+            - radio "Ok" [ref=f5e159] [cursor=pointer]
+            - radio "Good" [ref=f5e162] [cursor=pointer]

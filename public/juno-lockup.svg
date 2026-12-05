@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 48" role="img" aria-labelledby="title desc">
+  <title id="title">Juno BMT</title>
+  <desc id="desc">Juno, a self-hostable business management platform.</desc>
+  <rect x="1" y="1" width="46" height="46" rx="14" fill="#292722"/>
+  <path d="M14 12h21v15c0 7.2-4.4 11-11 11h-5v-6h5c3.1 0 5-1.6 5-5v-9H14z" fill="#F6F2EB"/>
+  <circle cx="14" cy="12" r="3" fill="#B43A2D"/>
+  <text x="59" y="29" fill="#292722" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="25" font-weight="700" letter-spacing="-1.2">juno</text>
+  <circle cx="114" cy="26" r="2.1" fill="#B43A2D"/>
+  <text x="60" y="41" fill="#625E56" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="7.2" font-weight="600" letter-spacing="1.15">BUSINESS, YOUR WAY</text>
+</svg>

@@ -1,0 +1,297 @@
+- generic [active] [ref=f25e1]:
+  - generic [ref=f25e3]:
+    - link "Back to home page" [ref=f25e4] [cursor=pointer]:
+      - /url: /
+      - 'img "Dribbble: the community for graphic design" [ref=f25e5]'
+    - generic [ref=f25e8]:
+      - combobox "Submit" [ref=f25e10]:
+        - search [ref=f25e11]:
+          - searchbox "Submit" [ref=f25e13]
+      - generic "Change search type" [ref=f25e14]:
+        - generic:
+          - generic:
+            - button "Shots" [ref=f25e15] [cursor=pointer]
+            - generic:
+              - generic:
+                - generic:
+                  - generic: Shots
+                  - generic: Designers
+                  - generic: Services
+      - button "Search" [ref=f25e17] [cursor=pointer]
+    - navigation [ref=f25e20]:
+      - list [ref=f25e22]:
+        - listitem [ref=f25e23]:
+          - link "Explore" [ref=f25e24] [cursor=pointer]:
+            - /url: /shots/popular
+        - listitem [ref=f25e25]:
+          - link "Hire Talent" [ref=f25e26] [cursor=pointer]:
+            - /url: /designers
+        - listitem [ref=f25e27]:
+          - link "Get Hired" [ref=f25e28] [cursor=pointer]:
+            - /url: /browse-project-briefs
+        - listitem [ref=f25e29]:
+          - link "Community" [ref=f25e30] [cursor=pointer]:
+            - /url: /stories
+    - generic [ref=f25e31]:
+      - link "Sign up" [ref=f25e32] [cursor=pointer]:
+        - /url: /signups/new
+      - link "Log in" [ref=f25e33] [cursor=pointer]:
+        - /url: /session/new
+  - generic [ref=f25e35]:
+    - generic [ref=f25e36]:
+      - paragraph
+      - paragraph [ref=f25e38]: Get 20% off your first payment for design and development services on Dribbble. Use code WELCOME20 🎉
+      - paragraph
+      - link "Get Started" [ref=f25e39] [cursor=pointer]:
+        - /url: https://dribbble.com/instantmatch
+    - button "close" [ref=f25e40] [cursor=pointer]
+  - main [ref=f25e45]:
+    - generic [ref=f25e47]:
+      - generic [ref=f25e49]:
+        - heading "IdeaPilot AI - Onboarding design for AI-powered SaaS platform" [level=1] [ref=f25e52]
+        - generic [ref=f25e54]:
+          - generic [ref=f25e55]:
+            - generic [ref=f25e56]:
+              - link [ref=f25e57] [cursor=pointer]:
+                - /url: /outcrowd
+                - generic [ref=f25e58]:
+                  - img "Outcrowd" [ref=f25e59]
+                  - generic: Online
+              - generic [ref=f25e60]:
+                - link "Outcrowd" [ref=f25e63] [cursor=pointer]:
+                  - /url: /outcrowd
+                - generic [ref=f25e64]:
+                  - button "Available for work" [ref=f25e65] [cursor=pointer]
+                  - link "Follow" [ref=f25e67] [cursor=pointer]:
+                    - /url: /outcrowd/followers
+            - generic [ref=f25e68]:
+              - link "outcrowd.io" [ref=f25e69] [cursor=pointer]:
+                - /url: https://www.outcrowd.io/
+              - button "Copy email to clipboard" [ref=f25e76] [cursor=pointer]:
+                - generic [ref=f25e77]: hello@outcrowd.io
+          - generic [ref=f25e78]:
+            - generic [ref=f25e79]:
+              - button "Like shot" [ref=f25e81] [cursor=pointer]
+              - listitem [ref=f25e84]:
+                - button "Save shot" [ref=f25e86] [cursor=pointer]
+              - link [ref=f25e89] [cursor=pointer]:
+                - /url: https://calendly.com/vlad-outcrowd/introductory-call-outcrowd-team
+            - button "Get in touch" [ref=f25e92] [cursor=pointer]
+        - generic [ref=f25e95]:
+          - link [ref=f25e99] [cursor=pointer]:
+            - /url: https://cdn.dribbble.com/userupload/16051636/file/original-e4c19e30927f5082703526dd7d46595b.png?resize=752x&vertical=center
+            - img "onboarding process design to the AI-powered platform" [ref=f25e100]
+          - generic [ref=f25e102]:
+            - 'heading "IdeaPilot AI: A Smooth Onboarding Journey" [level=2] [ref=f25e103]'
+            - paragraph [ref=f25e104]
+            - paragraph [ref=f25e105]:
+              - text: We've previously showcased the platform's powerful AI-driven features and user-centric design. Today, we delve into the
+              - strong [ref=f25e106]: onboarding process
+              - text: ", designed to guide users seamlessly through the platform setup."
+          - link [ref=f25e111] [cursor=pointer]:
+            - /url: https://cdn.dribbble.com/userupload/16051640/file/original-cfe2239485554a9b15accfe0a616fb5f.png?resize=752x&vertical=center
+            - img "onboarding design to the SaaS platform" [ref=f25e112]
+          - generic [ref=f25e114]:
+            - heading [level=2] [ref=f25e115]:
+              - strong [ref=f25e116]: A User-Centric Onboarding Experience
+            - paragraph [ref=f25e117]
+            - paragraph [ref=f25e118]:
+              - text: The IdeaPilot AI onboarding process prioritizes
+              - strong [ref=f25e119]: clarity and efficiency
+              - text: . By gathering essential user information from the start, we ensure the platform can deliver
+              - strong [ref=f25e120]: tailored recommendations and insights
+              - text: .
+          - link [ref=f25e125] [cursor=pointer]:
+            - /url: https://cdn.dribbble.com/userupload/16051638/file/original-f101520e0a323dc1266badf5a4e4cb75.png?resize=752x&vertical=center
+            - img "onboarding process for the business management platform" [ref=f25e126]
+          - link [ref=f25e131] [cursor=pointer]:
+            - /url: https://cdn.dribbble.com/userupload/16051639/file/original-4f2bae5e39d5960341611b17b2bae952.png?resize=752x&vertical=center
+          - generic [ref=f25e133]:
+            - heading [level=2] [ref=f25e134]:
+              - strong [ref=f25e135]: "Key Onboarding Steps:"
+            - paragraph [ref=f25e136]
+            - list [ref=f25e137]:
+              - listitem [ref=f25e138]:
+                - paragraph [ref=f25e139]:
+                  - strong [ref=f25e140]: "User Information Gathering:"
+                  - text: Users provide details about their business type (solo entrepreneur or team/company) to optimize the platform's recommendations.
+              - listitem [ref=f25e141]:
+                - paragraph [ref=f25e142]:
+                  - strong [ref=f25e143]: "Enhanced Security with Authenticator App:"
+                  - text: We prioritize user security through a two-factor authentication process, requiring users to scan a QR code and enter a verification code.
+              - listitem [ref=f25e144]:
+                - paragraph [ref=f25e145]:
+                  - strong [ref=f25e146]: "Industry Selection:"
+                  - text: Users specify their industry to receive more relevant insights and recommendations.
+              - listitem [ref=f25e147]:
+                - paragraph [ref=f25e148]:
+                  - strong [ref=f25e149]: "Account Creation Confirmation:"
+                  - text: A clear and concise final step confirms account creation and offers access to helpful resources.
+          - link [ref=f25e154] [cursor=pointer]:
+            - /url: https://cdn.dribbble.com/userupload/16051641/file/original-a0014b7b46373dfd5ce3365969ce51b6.png?resize=752x&vertical=center
+          - generic [ref=f25e156]:
+            - heading [level=2] [ref=f25e157]:
+              - strong [ref=f25e158]: Design for All Users
+            - paragraph [ref=f25e159]
+            - paragraph [ref=f25e160]:
+              - text: The onboarding process adheres to
+              - strong [ref=f25e161]: accessibility standards
+              - text: ", ensuring a welcoming experience for all users."
+              - strong [ref=f25e162]: High-contrast elements
+              - text: and a
+              - strong [ref=f25e163]: clean layout
+              - text: enhance readability and overall usability.
+          - generic [ref=f25e170]:
+            - button "Play" [ref=f25e171] [cursor=pointer]
+            - button "Unmute" [ref=f25e174] [cursor=pointer]
+            - generic [ref=f25e177] [cursor=pointer]
+          - generic [ref=f25e181]:
+            - paragraph
+            - heading [level=2] [ref=f25e182]:
+              - strong [ref=f25e183]: We ensure your brand image won't get lost in the market noise.
+            - paragraph [ref=f25e184]
+            - paragraph [ref=f25e185]: With design and branding, Outcrowd helps reveal your brand's essence and build products that attract users, impress investors, and drive breakthrough growth.
+            - paragraph [ref=f25e186]
+            - paragraph [ref=f25e187]: "Become a part of Outcrowd communities:"
+        - generic [ref=f25e188]:
+          - link [ref=f25e191] [cursor=pointer]:
+            - /url: /outcrowd
+            - generic [ref=f25e192]:
+              - img "Outcrowd" [ref=f25e193]
+              - generic: Online
+          - link "Outcrowd" [ref=f25e195] [cursor=pointer]:
+            - /url: /outcrowd
+          - link "Dribbble Select" [ref=f25e197] [cursor=pointer]:
+            - /url: /design-agency
+          - generic [ref=f25e201]: Creative branding & web design agency.
+          - generic [ref=f25e202]:
+            - button "Get in touch" [ref=f25e203] [cursor=pointer]
+            - link "Schedule a call" [ref=f25e205] [cursor=pointer]:
+              - /url: https://calendly.com/vlad-outcrowd/introductory-call-outcrowd-team
+        - generic [ref=f25e207]:
+          - link "outcrowd.io" [ref=f25e208] [cursor=pointer]:
+            - /url: https://www.outcrowd.io/
+          - button "Copy email to clipboard" [ref=f25e215] [cursor=pointer]:
+            - generic [ref=f25e216]: hello@outcrowd.io
+        - generic [ref=f25e217]:
+          - generic [ref=f25e218]:
+            - heading "More by Outcrowd" [level=4] [ref=f25e219]
+            - link "View profile" [ref=f25e220] [cursor=pointer]:
+              - /url: /outcrowd
+          - generic [ref=f25e221]:
+            - listitem [ref=f25e223]
+            - listitem [ref=f25e225]
+            - listitem [ref=f25e227]
+            - listitem [ref=f25e229]
+        - generic [ref=f25e230]:
+          - generic [ref=f25e231]:
+            - heading "Services by Outcrowd" [level=4] [ref=f25e232]
+            - paragraph [ref=f25e233]:
+              - link "View all services" [ref=f25e234] [cursor=pointer]:
+                - /url: /outcrowd/services
+          - generic [ref=f25e235]:
+            - 'button "View service: Brand Identity Creation" [ref=f25e236] [cursor=pointer]':
+              - generic [ref=f25e239]:
+                - generic [ref=f25e240]: Brand Identity Creation
+                - generic [ref=f25e241]: From $6,999
+            - 'button "View service: Logo Design" [ref=f25e242] [cursor=pointer]':
+              - generic [ref=f25e245]:
+                - generic [ref=f25e246]: Logo Design
+                - generic [ref=f25e247]: From $3,000
+            - 'button "View service: Brand Strategy" [ref=f25e248] [cursor=pointer]':
+              - generic [ref=f25e251]:
+                - generic [ref=f25e252]: Brand Strategy
+                - generic [ref=f25e253]: From $9,999
+            - 'button "View service: Brand Identity Redesign" [ref=f25e254] [cursor=pointer]':
+              - generic [ref=f25e257]:
+                - generic [ref=f25e258]: Brand Identity Redesign
+                - generic [ref=f25e259]: From $1,750
+        - separator [ref=f25e260]
+        - generic [ref=f25e261]:
+          - heading "You might also like" [level=5] [ref=f25e262]
+          - generic [ref=f25e263]:
+            - listitem [ref=f25e264]
+            - listitem [ref=f25e265]
+            - listitem [ref=f25e266]
+            - listitem [ref=f25e267]
+            - listitem [ref=f25e268]
+            - listitem [ref=f25e269]
+            - listitem [ref=f25e270]
+            - listitem [ref=f25e271]
+            - listitem [ref=f25e272]
+            - listitem [ref=f25e273]
+            - listitem [ref=f25e274]
+            - listitem [ref=f25e275]
+      - generic [ref=f25e281]:
+        - button "View comments 33" [ref=f25e282] [cursor=pointer]:
+          - generic: View comments
+          - generic [ref=f25e285]: "33"
+        - button "Share actions" [ref=f25e286] [cursor=pointer]
+        - button "Detail actions" [ref=f25e289] [cursor=pointer]
+  - contentinfo [ref=f25e293]:
+    - generic [ref=f25e294]:
+      - generic [ref=f25e295]:
+        - 'link "Dribbble: the community for graphic design Back to home page" [ref=f25e296] [cursor=pointer]':
+          - /url: /
+          - 'img "Dribbble: the community for graphic design" [ref=f25e297]'
+          - generic: Back to home page
+        - list [ref=f25e299]:
+          - listitem [ref=f25e300]:
+            - link "For designers" [ref=f25e301] [cursor=pointer]:
+              - /url: /for-designers
+          - listitem [ref=f25e302]:
+            - link "Hire talent" [ref=f25e303] [cursor=pointer]:
+              - /url: /hiring
+          - listitem [ref=f25e304]:
+            - link "Inspiration" [ref=f25e305] [cursor=pointer]:
+              - /url: /shots/popular
+          - listitem [ref=f25e306]:
+            - link "Advertising" [ref=f25e307] [cursor=pointer]:
+              - /url: /advertise
+          - listitem [ref=f25e308]:
+            - link "Blog" [ref=f25e309] [cursor=pointer]:
+              - /url: /stories
+          - listitem [ref=f25e310]:
+            - link "About" [ref=f25e311] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=f25e312]:
+            - link "Support" [ref=f25e313] [cursor=pointer]:
+              - /url: /contact
+        - generic [ref=f25e314]:
+          - link "X" [ref=f25e315] [cursor=pointer]:
+            - /url: http://x.com/dribbble
+          - link "Facebook" [ref=f25e318] [cursor=pointer]:
+            - /url: http://facebook.com/dribbble
+          - link "Instagram" [ref=f25e321] [cursor=pointer]:
+            - /url: http://instagram.com/dribbble
+          - link "Pinterest" [ref=f25e324] [cursor=pointer]:
+            - /url: http://www.pinterest.com/dribbble/
+      - generic [ref=f25e327]:
+        - list [ref=f25e328]:
+          - listitem [ref=f25e329]: © 2026 Dribbble
+          - listitem [ref=f25e330]:
+            - link "Terms" [ref=f25e331] [cursor=pointer]:
+              - /url: /terms
+          - listitem [ref=f25e332]:
+            - link "Privacy" [ref=f25e333] [cursor=pointer]:
+              - /url: /privacy
+          - listitem [ref=f25e334]:
+            - link "Cookies" [ref=f25e335] [cursor=pointer]:
+              - /url: /cookie-policy
+        - list [ref=f25e336]:
+          - listitem [ref=f25e337]:
+            - link "Jobs" [ref=f25e338] [cursor=pointer]:
+              - /url: /directories/jobs
+          - listitem [ref=f25e339]:
+            - link "Tags" [ref=f25e340] [cursor=pointer]:
+              - /url: /tags
+          - listitem [ref=f25e341]:
+            - link "Places" [ref=f25e342] [cursor=pointer]:
+              - /url: /places
+          - listitem [ref=f25e343]:
+            - link "Resources" [ref=f25e344] [cursor=pointer]:
+              - /url: /resources
+  - generic:
+    - link "close":
+      - /url: "#"
+  - iframe [aria-hidden] [ref=f25e345]

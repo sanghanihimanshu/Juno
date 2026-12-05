@@ -1,0 +1,58 @@
+- generic [active] [ref=f33e1]:
+  - region "Setup progress" [ref=f33e2]:
+    - generic [ref=f33e3]:
+      - strong [ref=f33e4]: First run · step 1 of 5
+      - generic [ref=f33e5]: Private to your installation
+  - main [ref=f33e12]:
+    - generic [ref=f33e14]:
+      - paragraph [ref=f33e15]: First run · access
+      - heading "Create the first administrator." [level=1] [ref=f33e16]
+      - paragraph [ref=f33e17]: Claim administrator access for this Juno installation. After setup, new team members join by invitation only.
+      - generic [ref=f33e18]:
+        - generic [ref=f33e19]:
+          - generic [ref=f33e20]: One-time setup key
+          - textbox "One-time setup key" [ref=f33e21]:
+            - /placeholder: Provided by your installation operator
+          - paragraph [ref=f33e22]: The key is disabled as soon as the first administrator is created.
+        - generic [ref=f33e23]:
+          - generic [ref=f33e24]: Full name
+          - textbox "Full name" [ref=f33e25]:
+            - /placeholder: Your name
+        - generic [ref=f33e26]:
+          - generic [ref=f33e27]: Work email
+          - textbox "Work email" [ref=f33e28]:
+            - /placeholder: you@company.com
+        - generic [ref=f33e29]:
+          - generic [ref=f33e30]: Password
+          - textbox "Password" [ref=f33e31]:
+            - /placeholder: At least 12 characters
+        - generic [ref=f33e32]:
+          - generic [ref=f33e33]: Confirm password
+          - textbox "Confirm password" [ref=f33e34]:
+            - /placeholder: Enter it again
+      - button "Set up administrator" [ref=f33e36] [cursor=pointer]: Set up administrator →
+    - complementary "Juno setup context" [ref=f33e37]:
+      - paragraph [ref=f33e38]: JUNO · YOUR INSTANCE
+      - heading "Business tools. On your terms." [level=2] [ref=f33e40]
+      - paragraph [ref=f33e41]: Your data and workflows stay on infrastructure your organization operates.
+      - list [ref=f33e42]:
+        - listitem [ref=f33e43]:
+          - generic [aria-hidden] [ref=f33e44]: ✓
+          - generic [ref=f33e45]: Private to this installation
+        - listitem [ref=f33e46]:
+          - generic [aria-hidden] [ref=f33e47]: ✓
+          - generic [ref=f33e48]: One operating organization
+        - listitem [ref=f33e49]:
+          - generic [aria-hidden] [ref=f33e50]: ✓
+          - generic [ref=f33e51]: Team access by invitation
+      - generic [ref=f33e52]:
+        - paragraph [ref=f33e53]: SETUP SNAPSHOT
+        - generic [ref=f33e54]:
+          - generic [ref=f33e55]: Organization
+          - strong [ref=f33e56]: Not set yet
+        - generic [ref=f33e57]:
+          - generic [ref=f33e58]: Blueprint
+          - strong [ref=f33e59]: Choose in setup
+        - generic [ref=f33e60]:
+          - generic [ref=f33e61]: Access
+          - strong [ref=f33e62]: Administrator first
