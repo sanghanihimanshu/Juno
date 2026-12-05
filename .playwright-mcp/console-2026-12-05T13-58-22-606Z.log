@@ -1,2 +1,0 @@
-[    4312ms] [ERROR] Not signed in with the identity provider. @ https://dribbble.com/search/japanese-red-minimal-brand-identity:1
-[   18270ms] [ERROR] [GSI_LOGGER]: FedCM get() rejects with NetworkError: Error retrieving a token. @ https://accounts.google.com/gsi/client:89
